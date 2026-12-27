@@ -1,0 +1,6 @@
+{
+  "name": "City Sim",
+  "description": "A tactile 3D architectural city-building simulation game. Design roads, zone neighborhoods, balance power and water, and grow a sunlit river valley into a thriving metropolis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
